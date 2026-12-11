@@ -33,3 +33,4 @@ while read -r ip nume rest; do
         fi
     done
 done < /etc/hosts
+echo "Script realizat de Andrei Caraman"
